@@ -1,13 +1,13 @@
 {
-  "name": "AFK Bot",
+  "name": "VoidGlaze_AFK_Bot",
   "bot-account": {
-    "username": "YourBotUsername",
-    "password": "",
-    "type": "offline"
+    "username": "Void_AFK",
+    "password": "AFK@123",
+    "type": "mojang"
   },
   "server": {
-    "ip": "your.server.ip",
-    "port": 25565,
+    "ip": "VoidGlazeSMP.aternos.me",
+    "port": 44462,
     "version": "",
     "try-creative": false
   },
